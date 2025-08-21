@@ -202,7 +202,6 @@
     )
   )
 )
-
 ;; Cancel dispute (only by plaintiff before arbitrator assignment)
 (define-public (cancel-dispute (dispute-id uint))
   (let
