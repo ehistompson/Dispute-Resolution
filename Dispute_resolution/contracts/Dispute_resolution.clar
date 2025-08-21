@@ -250,7 +250,6 @@
     )
   )
 )
-
 ;; Update arbitrator fee
 (define-public (update-arbitrator-fee (new-fee uint))
   (let
