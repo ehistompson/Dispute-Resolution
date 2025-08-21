@@ -145,7 +145,6 @@
     )
   )
 )
-
 ;; Resolve dispute (only by assigned arbitrator)
 (define-public (resolve-dispute 
   (dispute-id uint) 
