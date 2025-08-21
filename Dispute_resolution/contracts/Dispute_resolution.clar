@@ -306,7 +306,6 @@
     false
   )
 )
-
 ;; Get dispute status
 (define-read-only (get-dispute-status (dispute-id uint))
   (match (map-get? disputes { dispute-id: dispute-id })
