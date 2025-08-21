@@ -235,7 +235,6 @@
     )
   )
 )
-
 ;; Deactivate arbitrator
 (define-public (deactivate-arbitrator)
   (let
