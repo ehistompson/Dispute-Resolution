@@ -115,7 +115,6 @@
     )
   )
 )
-
 ;; Assign arbitrator to dispute
 (define-public (assign-arbitrator (dispute-id uint) (arbitrator principal))
   (let
